@@ -14,7 +14,7 @@ app.use(express.urlencoded({ extended: true }));
 // cors
 
 const corsOptions = {
-    origin: "https://down-bot-ai-chatbot.vercel.app", 
+    origin: "https://down-bot-ai-chatbot-i2k6.vercel.app", 
     credentials: true,
     methods: ['GET', 'POST', 'DELETE']
 }
