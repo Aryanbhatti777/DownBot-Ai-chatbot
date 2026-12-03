@@ -13,14 +13,14 @@ app.use(express.urlencoded({ extended: true }));
 
 // cors
 
-const allowedOrigins = ['http://localhost:5173', 'https://down-bot-ai-chatbot.vercel.app'];
-app.use((req, res, next) => {
-    const origin = req.headers.origin;
-    if(allowedOrigins.includes(origin)) {
-        res.setHeader('Access-Control-Allow-Origin', origin);
-    }
-    next();
-});
+const corsOptions = {
+    origin: "https://down-bot-ai-chatbot.vercel.app", 
+    credentials: true,
+    methods: ['GET', 'POST', 'DELETE']
+}
+
+app.use(cors(corsOptions));
+
 app.use(cookieParser());
 app.use(morgan(config.nodeEnv === "production" ? "combined" : "dev"));
 app.use("/api/v1", routes);
