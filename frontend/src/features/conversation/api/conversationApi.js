@@ -1,4 +1,4 @@
-const baseUrl = "/api/v1/conversation";
+const baseUrl = "https://down-bot-ai-chatbot.vercel.app/api/v1/conversations";
 
 function authHeaders(accessToken) {
   return {
