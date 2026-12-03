@@ -5,6 +5,7 @@ import { config } from "./config/env.js";
 import { errorMiddleware } from "./middleware/error.middleware.js";
 import { notFoundMiddleware } from "./middleware/notFound.middleware.js";
 import routes from "./routes/index.routes.js";
+import cors from "cors";
 
 const app = express();
 
