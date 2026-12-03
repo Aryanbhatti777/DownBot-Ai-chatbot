@@ -1,6 +1,5 @@
 import { ChatGroq } from "@langchain/groq";
 import { config } from "../../config/env.js";
-import { ChatCohere } from '@langchain/cohere';
 import {ChatOpenAI} from '@langchain/openai'
 
 const model = new ChatOpenAI({
