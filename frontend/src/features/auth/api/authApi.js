@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const client = axios.create({
-  baseURL: "https://down-bot-ai-chatbot.vercel.app/api/v1/auth",
+  baseURL: "https://downbot-ai-chatbot.onrender.com/api/v1/auth",
   withCredentials: true,
   headers: { "Content-Type": "application/json" }
 });

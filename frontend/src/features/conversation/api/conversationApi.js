@@ -1,4 +1,4 @@
-const baseUrl = "https://down-bot-ai-chatbot.vercel.app/api/v1/conversations";
+const baseUrl = "https://downbot-ai-chatbot.onrender.com/api/v1/conversations";
 
 function authHeaders(accessToken) {
   return {
