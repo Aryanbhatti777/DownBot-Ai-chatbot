@@ -1,6 +1,6 @@
-import app from "./app.js";
-import { connectDatabase } from "./config/db.js";
 import { config } from "./config/env.js";
+import { connectDatabase } from "./config/db.js";
+import app from "./app.js";
 
 /** Connects to MongoDB before accepting HTTP requests. */
 async function startServer() {
@@ -10,7 +10,7 @@ async function startServer() {
   });
 }
 
-startServer().catch((error) => {
+await startServer().catch((error) => {
   console.error("Server startup failed:", error);
   process.exitCode = 1;
 });
